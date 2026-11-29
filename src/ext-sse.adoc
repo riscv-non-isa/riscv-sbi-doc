@@ -342,6 +342,9 @@ resume the interrupted state for a completed event:
 . if `Ssdbltrp` extension is available to supervisor mode:
   .. Set `sstatus.SDT` CSR bit = `INTERRUPTED_FLAGS[5:5]` event attribute value
 . if `Zicfilp` extension is available to supervisor mode:
+  .. Set landing pad state = `sstatus.SPELP` CSR bit value if landing pad
+     checking is enabled for the privilege mode and virtualization state
+     being resumed; otherwise, set landing pad state = NO_LP_EXPECTED
   .. Set `sstatus.SPELP` CSR bit = `INTERRUPTED_FLAGS[4:4]` event attribute value
 . if H-extension is available to supervisor mode:
   .. Set virtualization state = `hstatus.SPV` CSR bit value
