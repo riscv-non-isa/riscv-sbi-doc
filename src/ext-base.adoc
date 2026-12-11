@@ -114,4 +114,5 @@ value for this CSR.
 | 9                 | coreboot
 | 10                | oreboot
 | 11                | bhyve
+| 12                | Bao Hypervisor
 |===
