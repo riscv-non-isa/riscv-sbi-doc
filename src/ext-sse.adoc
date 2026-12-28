@@ -355,7 +355,7 @@ resume the interrupted state for a completed event:
 . Set `sepc` = `INTERRUPTED_SEPC` event attribute value
 
 If the supervisor software wishes to resume from a different location,
-it can update the event attributes of the software event before calling
+it can modify the `sepc`, `sstatus`, and `hstatus` CSRs before calling
 `sbi_sse_complete`.
 
 === Function: Read software event attributes (FID #0)
