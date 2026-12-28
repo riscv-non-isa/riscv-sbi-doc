@@ -434,7 +434,8 @@ For global events, the event attributes are updated for all the harts.
 
 The possible error codes returned in `sbiret.error` are shown in
 <<table_sse_write_attrs_errors>> below. In case of errors with attribute values,
-the first error encountered (based on attributes ID order) is returned.
+no event attribute is updated and the first error encountered (based on
+attributes ID order) is returned.
 
 [#table_sse_write_attrs_errors]
 .SSE Event Attributes Write Errors
